@@ -1,0 +1,82 @@
+
+body {
+    background: linear-gradient(to left, #9742ff, #fff);
+}
+nav{
+    margin: 0;
+    padding: 0;
+}
+nav h1{
+    color:#000 ;
+    font-family: sans-serif;
+    font-weight: 900;
+    font-size: 32px;
+    margin-top: 30px;
+    margin-left: 20px;
+}
+.iconBar{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+.iconBar li {
+    margin: 0 10px;
+}
+
+.iconBar a {
+    display: block;
+    padding: 15px;
+    color: black;
+    text-decoration: none;
+    font-size: 16px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.iconBar a:hover {
+    background-color: #ce8aff;
+    border-radius: 5px;
+}
+.button{
+    float: right;
+    background-color: white;
+    color: #a024ff;
+    padding: 10px 20px;
+    border-radius: 25px; 
+    text-decoration:none;
+    font-size: 16px;
+    font-weight: bold;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-right: 20px;
+}
+
+.Title{
+    
+    font-size: 70px; 
+    font-weight: 900;
+    margin-left: 100px;
+    margin-top: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: -5px;
+}
+.secTxt{
+    margin-left: 100px;
+    font-size: 24px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 200;
+    margin-top: -5px;
+}
+.button2{
+    float: left;
+    background-color: #a024ff;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 25px; 
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-left: 100px;
+    margin-top: 20px;
+}
